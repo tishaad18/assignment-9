@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Bloom Keys</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- p5.js -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js">
+  </script>
+
+  <!-- p5.sound -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/addons/p5.sound.min.js">
+  </script>
+
+  <script src="sketch.js" defer></script>
+</head>
+
+<body>
+
+  <main>
+
+    <div class="info">
+
+      <p class="option">
+        OPTION A · MAKE AN INSTRUMENT
+      </p>
+
+      <h1>
+        BLOOM<br>KEYS
+      </h1>
+
+      <p class="instructions">
+        PRESS
+        <strong>A S D F G H J K</strong><br>
+        HOLD TO SUSTAIN · PLAY MULTIPLE KEYS TOGETHER<br>
+        MOVE YOUR MOUSE TO BEND THE VISUAL FIELD
+      </p>
+
+    </div>
+
+
+    <div class="legend">
+
+      <span>A</span>
+      <span>S</span>
+      <span>D</span>
+      <span>F</span>
+      <span>G</span>
+      <span>H</span>
+      <span>J</span>
+      <span>K</span>
+
+    </div>
+
+
+    <div id="canvas-container"></div>
+
+
+    <!-- AUDIO GATE -->
+
+    <button
+      id="audio-gate"
+      type="button"
+    >
+
+      <span class="gate-small">
+        BLOOM KEYS
+      </span>
+
+      <span class="gate-main">
+        ENABLE SOUND
+      </span>
+
+      <span class="gate-bottom">
+        click once to begin
+      </span>
+
+    </button>
+
+  </main>
+
+</body>
+
+</html>
